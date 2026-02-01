@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Free Board Foot Calculator</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div id="calculator-container">
+    <h3>Board Foot Calculator & Cost </h3>
+    
+    <div class="input-group">
+        <label>Thickness (in)</label>
+        <input type="number" id="h" placeholder="1">
+    </div>
+
+    <div class="input-group">
+        <label>Width (in)</label>
+        <input type="number" id="w" placeholder="6">
+    </div>
+
+    <div class="input-group">
+        <label>Length Unit</label>
+        <select id="unit">
+            <option value="144">Inches (in)</option>
+            <option value="12">Feet (ft)</option>
+        </select>
+    </div>
+
+    <div class="input-group">
+        <label>Length Value</label>
+        <input type="number" id="l" placeholder="96">
+    </div>
+    <div class="input-group">
+        <label>Price per Board Foot ($)</label>
+        <input type="number" id="price" placeholder="5.50" step="0.01">
+    </div>
+  
+    <button onclick="calculate()">Calculate Total</button>
+    
+    <div id="result">0.00 <span>bd ft</span></div>
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
